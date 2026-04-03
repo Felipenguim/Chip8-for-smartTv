@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp \"C:/Users/felip/Programacao/emuladores/Chip8/roms/pong2.c8\" \"C:/Users/felip/AndroidStudioProjects/HelloWorld/app/src/main/assets/roms/\")",
+      "Bash(cp \"C:/Users/felip/Programacao/emuladores/Chip8/BC_test.ch8\" \"C:/Users/felip/AndroidStudioProjects/HelloWorld/app/src/main/assets/roms/\")",
+      "Bash(cp \"C:/Users/felip/Programacao/emuladores/Chip8/Airplane.ch8\" \"C:/Users/felip/AndroidStudioProjects/HelloWorld/app/src/main/assets/roms/\")",
+      "Bash(cp \"C:/Users/felip/Programacao/emuladores/Chip8/tetris.c8\" \"C:/Users/felip/AndroidStudioProjects/HelloWorld/app/src/main/assets/roms/\")",
+      "Bash(cp \"C:/Users/felip/Programacao/emuladores/Chip8/Pong \\(1 player\\).ch8\" \"C:/Users/felip/AndroidStudioProjects/HelloWorld/app/src/main/assets/roms/\")"
+    ]
+  }
+}
